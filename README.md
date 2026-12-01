@@ -63,6 +63,8 @@ pip install -r requirements.txt
 
 ## 5. 评估
 
+**2026-12-01 :** 已公开权重文件：[Google Drive](https://drive.google.com/file/d/1fKNzfxYqM_IKt3BGKuwLIvVtYGabfLx9/view?usp=sharing)，欢迎复现与验证🎉
+
 `lsf3d/inferencedata`文件夹下是我们的评估结果和对应的推理得到的测试集结果，如果您想自行推理得到对应的测试结果，请修改`lsf3d`文件夹下的`inference_xxx.py`的测试路径为您的推理测试集存放路径。
 评估代码运行的指令您可以查看[inference.txt](https://github.com/Strivy-ZSY/litesegformer3d/blob/main/lsf3d/inferencedata/inference.txt)文件。
 
