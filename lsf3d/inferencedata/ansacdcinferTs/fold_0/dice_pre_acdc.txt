@@ -1,0 +1,573 @@
+********************
+patient002_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient002_frame01.nii.gz
+Dice_rv: 0.9616
+Dice_myo: 0.8761
+Dice_lv: 0.9531
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient002_frame12.nii.gz
+hd_rv: 2.2361
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient002_frame12.nii.gz
+Dice_rv: 0.6629
+Dice_myo: 0.9063
+Dice_lv: 0.9613
+hd_rv: 2.2361
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient003_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient003_frame01.nii.gz
+Dice_rv: 0.9381
+Dice_myo: 0.9192
+Dice_lv: 0.9786
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient003_frame15.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient003_frame15.nii.gz
+Dice_rv: 0.9380
+Dice_myo: 0.9184
+Dice_lv: 0.9719
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient008_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient008_frame01.nii.gz
+Dice_rv: 0.9590
+Dice_myo: 0.8976
+Dice_lv: 0.9746
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient008_frame13.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient008_frame13.nii.gz
+Dice_rv: 0.9241
+Dice_myo: 0.9041
+Dice_lv: 0.9681
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient009_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient009_frame01.nii.gz
+Dice_rv: 0.8892
+Dice_myo: 0.9153
+Dice_lv: 0.9747
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient009_frame13.nii.gz
+hd_rv: 2.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient009_frame13.nii.gz
+Dice_rv: 0.7981
+Dice_myo: 0.9223
+Dice_lv: 0.9736
+hd_rv: 2.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient012_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient012_frame01.nii.gz
+Dice_rv: 0.9320
+Dice_myo: 0.8709
+Dice_lv: 0.9750
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient012_frame13.nii.gz
+hd_rv: 2.4495
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient012_frame13.nii.gz
+Dice_rv: 0.7283
+Dice_myo: 0.8596
+Dice_lv: 0.9403
+hd_rv: 2.4495
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient014_frame01.nii.gz
+hd_rv: 2.0000
+hd_myo: 2.0000
+hd_lv: 1.4142
+********************
+patient014_frame01.nii.gz
+Dice_rv: 0.8157
+Dice_myo: 0.8101
+Dice_lv: 0.9336
+hd_rv: 2.0000
+hd_myo: 2.0000
+hd_lv: 1.4142
+********************
+********************
+patient014_frame13.nii.gz
+hd_rv: 2.0000
+hd_myo: 2.0000
+hd_lv: 2.0000
+********************
+patient014_frame13.nii.gz
+Dice_rv: 0.8960
+Dice_myo: 0.7977
+Dice_lv: 0.9157
+hd_rv: 2.0000
+hd_myo: 2.0000
+hd_lv: 2.0000
+********************
+********************
+patient017_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient017_frame01.nii.gz
+Dice_rv: 0.9596
+Dice_myo: 0.8687
+Dice_lv: 0.9753
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient017_frame09.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient017_frame09.nii.gz
+Dice_rv: 0.9610
+Dice_myo: 0.9010
+Dice_lv: 0.9767
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient024_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient024_frame01.nii.gz
+Dice_rv: 0.9448
+Dice_myo: 0.9125
+Dice_lv: 0.9599
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient024_frame09.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient024_frame09.nii.gz
+Dice_rv: 0.9072
+Dice_myo: 0.9501
+Dice_lv: 0.9199
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient042_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient042_frame01.nii.gz
+Dice_rv: 0.9622
+Dice_myo: 0.8876
+Dice_lv: 0.9730
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient042_frame16.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient042_frame16.nii.gz
+Dice_rv: 0.8253
+Dice_myo: 0.8906
+Dice_lv: 0.9584
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient048_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient048_frame01.nii.gz
+Dice_rv: 0.9014
+Dice_myo: 0.8803
+Dice_lv: 0.9570
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient048_frame08.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient048_frame08.nii.gz
+Dice_rv: 0.8676
+Dice_myo: 0.8995
+Dice_lv: 0.9485
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient049_frame01.nii.gz
+hd_rv: 1.7321
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient049_frame01.nii.gz
+Dice_rv: 0.8308
+Dice_myo: 0.8101
+Dice_lv: 0.8874
+hd_rv: 1.7321
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient049_frame11.nii.gz
+hd_rv: 7.9493
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient049_frame11.nii.gz
+Dice_rv: 0.4650
+Dice_myo: 0.8308
+Dice_lv: 0.8793
+hd_rv: 7.9493
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient053_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient053_frame01.nii.gz
+Dice_rv: 0.9518
+Dice_myo: 0.9182
+Dice_lv: 0.9751
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient053_frame12.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient053_frame12.nii.gz
+Dice_rv: 0.8810
+Dice_myo: 0.9055
+Dice_lv: 0.9669
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient055_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient055_frame01.nii.gz
+Dice_rv: 0.9287
+Dice_myo: 0.8888
+Dice_lv: 0.9588
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient055_frame10.nii.gz
+hd_rv: 2.2361
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient055_frame10.nii.gz
+Dice_rv: 0.7806
+Dice_myo: 0.9030
+Dice_lv: 0.9507
+hd_rv: 2.2361
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient064_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient064_frame01.nii.gz
+Dice_rv: 0.9645
+Dice_myo: 0.9217
+Dice_lv: 0.9660
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient064_frame12.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient064_frame12.nii.gz
+Dice_rv: 0.9161
+Dice_myo: 0.9267
+Dice_lv: 0.9326
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient067_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient067_frame01.nii.gz
+Dice_rv: 0.9476
+Dice_myo: 0.8680
+Dice_lv: 0.9644
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient067_frame10.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient067_frame10.nii.gz
+Dice_rv: 0.9528
+Dice_myo: 0.9264
+Dice_lv: 0.9465
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient079_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient079_frame01.nii.gz
+Dice_rv: 0.9624
+Dice_myo: 0.9405
+Dice_lv: 0.9764
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient079_frame11.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient079_frame11.nii.gz
+Dice_rv: 0.9144
+Dice_myo: 0.9398
+Dice_lv: 0.9408
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient081_frame01.nii.gz
+hd_rv: 6.1644
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient081_frame01.nii.gz
+Dice_rv: 0.8526
+Dice_myo: 0.8349
+Dice_lv: 0.9679
+hd_rv: 6.1644
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient081_frame07.nii.gz
+hd_rv: 7.0781
+hd_myo: 1.4142
+hd_lv: 2.8284
+********************
+patient081_frame07.nii.gz
+Dice_rv: 0.7158
+Dice_myo: 0.8390
+Dice_lv: 0.8377
+hd_rv: 7.0781
+hd_myo: 1.4142
+hd_lv: 2.8284
+********************
+********************
+patient088_frame01.nii.gz
+hd_rv: 1.7321
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient088_frame01.nii.gz
+Dice_rv: 0.9107
+Dice_myo: 0.8242
+Dice_lv: 0.9613
+hd_rv: 1.7321
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient088_frame12.nii.gz
+hd_rv: 3.0000
+hd_myo: 1.4142
+hd_lv: 1.0000
+********************
+patient088_frame12.nii.gz
+Dice_rv: 0.7824
+Dice_myo: 0.8192
+Dice_lv: 0.8910
+hd_rv: 3.0000
+hd_myo: 1.4142
+hd_lv: 1.0000
+********************
+********************
+patient092_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient092_frame01.nii.gz
+Dice_rv: 0.9586
+Dice_myo: 0.8879
+Dice_lv: 0.9680
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient092_frame06.nii.gz
+hd_rv: 1.4142
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient092_frame06.nii.gz
+Dice_rv: 0.8890
+Dice_myo: 0.9194
+Dice_lv: 0.9405
+hd_rv: 1.4142
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient095_frame01.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+patient095_frame01.nii.gz
+Dice_rv: 0.9694
+Dice_myo: 0.8431
+Dice_lv: 0.9688
+hd_rv: 1.0000
+hd_myo: 1.0000
+hd_lv: 1.0000
+********************
+********************
+patient095_frame12.nii.gz
+hd_rv: 1.0000
+hd_myo: 1.4142
+hd_lv: 1.4142
+********************
+patient095_frame12.nii.gz
+Dice_rv: 0.9323
+Dice_myo: 0.8597
+Dice_lv: 0.9102
+hd_rv: 1.0000
+hd_myo: 1.4142
+hd_lv: 1.4142
+********************
+********************
+Mean_Dice
+Dice_rv0.8819595918467785
+Dice_myo0.8848690681588763
+Dice_lv0.949482938378505
+Mean_HD
+HD_rv1.7247941643880558
+HD_myo1.0810660171779822
+HD_lv1.0914213562373096
+********************
+avg_hd:1.299093845934449
+DSC:0.9054371994613866
+HD:1.299093845934449
