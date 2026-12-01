@@ -1,0 +1,262 @@
+********************
+img0001.nii.gz
+Dice_spleen: 0.9676
+Dice_right_kidney: 0.9631
+Dice_left_kidney: 0.9593
+Dice_gallbladder: 0.5952
+Dice_liver: 0.9782
+Dice_stomach: 0.9124
+Dice_aorta: 0.9241
+Dice_pancreas: 0.4405
+hd_spleen: 1.4142
+hd_right_kidney: 1.7321
+hd_left_kidney: 1.4142
+hd_gallbladder: 17.2047
+hd_liver: 1.4142
+hd_stomach: 5.0000
+hd_aorta: 2.2361
+hd_pancreas: 26.0010
+DSC:0.8425489787477052
+hd:7.052046398674861
+********************
+img0002.nii.gz
+Dice_spleen: 0.9342
+Dice_right_kidney: 0.9499
+Dice_left_kidney: 0.9633
+Dice_gallbladder: 0.8452
+Dice_liver: 0.9721
+Dice_stomach: 0.9176
+Dice_aorta: 0.9383
+Dice_pancreas: 0.8498
+hd_spleen: 1.4142
+hd_right_kidney: 1.4142
+hd_left_kidney: 1.0000
+hd_gallbladder: 4.4721
+hd_liver: 1.4142
+hd_stomach: 3.0000
+hd_aorta: 1.7321
+hd_pancreas: 2.8284
+DSC:0.9212891581710398
+hd:2.1594068218042413
+********************
+img0003.nii.gz
+Dice_spleen: 0.9677
+Dice_right_kidney: 0.9320
+Dice_left_kidney: 0.9535
+Dice_gallbladder: 0.8219
+Dice_liver: 0.9319
+Dice_stomach: 0.2293
+Dice_aorta: 0.8098
+Dice_pancreas: 0.8424
+hd_spleen: 1.0000
+hd_right_kidney: 2.0000
+hd_left_kidney: 1.4142
+hd_gallbladder: 4.1231
+hd_liver: 21.0950
+hd_stomach: 77.7496
+hd_aorta: 75.4993
+hd_pancreas: 3.0000
+DSC:0.8110495798834665
+hd:23.23515975947867
+********************
+img0004.nii.gz
+Dice_spleen: 0.9235
+Dice_right_kidney: 0.9442
+Dice_left_kidney: 0.9612
+Dice_gallbladder: 0.6272
+Dice_liver: 0.9657
+Dice_stomach: 0.7020
+Dice_aorta: 0.9084
+Dice_pancreas: 0.6148
+hd_spleen: 3.3166
+hd_right_kidney: 2.0000
+hd_left_kidney: 1.4142
+hd_gallbladder: 4.1231
+hd_liver: 1.7321
+hd_stomach: 15.1658
+hd_aorta: 2.4495
+hd_pancreas: 20.9762
+DSC:0.8308582181737254
+hd:6.397176547525543
+********************
+img0008.nii.gz
+Dice_spleen: 0.9268
+Dice_right_kidney: 0.0000
+Dice_left_kidney: 0.0000
+Dice_gallbladder: 0.8893
+Dice_liver: 0.9665
+Dice_stomach: 0.8604
+Dice_aorta: 0.9272
+Dice_pancreas: 0.8432
+hd_spleen: 3.0000
+hd_right_kidney: 73.5874
+hd_left_kidney: 169.3986
+hd_gallbladder: 1.4142
+hd_liver: 1.4142
+hd_stomach: 14.1774
+hd_aorta: 1.4142
+hd_pancreas: 4.0000
+DSC:0.6766661801609408
+hd:33.550761543957314
+********************
+img0022.nii.gz
+Dice_spleen: 0.9566
+Dice_right_kidney: 0.9512
+Dice_left_kidney: 0.9469
+Dice_gallbladder: 0.8980
+Dice_liver: 0.9600
+Dice_stomach: 0.9454
+Dice_aorta: 0.9399
+Dice_pancreas: 0.8614
+hd_spleen: 2.2361
+hd_right_kidney: 1.0000
+hd_left_kidney: 1.0000
+hd_gallbladder: 1.0000
+hd_liver: 2.0000
+hd_stomach: 1.4142
+hd_aorta: 1.4142
+hd_pancreas: 2.0000
+DSC:0.9324183756775182
+hd:1.5080618877807475
+********************
+img0025.nii.gz
+Dice_spleen: 0.9612
+Dice_right_kidney: 0.9451
+Dice_left_kidney: 0.9580
+Dice_gallbladder: 0.9117
+Dice_liver: 0.9193
+Dice_stomach: 0.6406
+Dice_aorta: 0.9450
+Dice_pancreas: 0.7640
+hd_spleen: 1.0000
+hd_right_kidney: 1.0000
+hd_left_kidney: 1.0000
+hd_gallbladder: 1.0000
+hd_liver: 8.5440
+hd_stomach: 32.1776
+hd_aorta: 1.0000
+hd_pancreas: 3.7417
+DSC:0.8806077460697173
+hd:6.182911526776342
+********************
+img0029.nii.gz
+Dice_spleen: 0.9669
+Dice_right_kidney: 0.9534
+Dice_left_kidney: 0.9512
+Dice_gallbladder: 0.8518
+Dice_liver: 0.9807
+Dice_stomach: 0.9188
+Dice_aorta: 0.9458
+Dice_pancreas: 0.8493
+hd_spleen: 1.0000
+hd_right_kidney: 1.0000
+hd_left_kidney: 1.0000
+hd_gallbladder: 5.2812
+hd_liver: 1.0000
+hd_stomach: 2.4495
+hd_aorta: 1.4142
+hd_pancreas: 4.0000
+DSC:0.9272423429914437
+hd:2.1431139126069265
+********************
+img0032.nii.gz
+Dice_spleen: 0.9289
+Dice_right_kidney: 0.9432
+Dice_left_kidney: 0.9473
+Dice_gallbladder: 0.8811
+Dice_liver: 0.9717
+Dice_stomach: 0.4483
+Dice_aorta: 0.9429
+Dice_pancreas: 0.7379
+hd_spleen: 3.6056
+hd_right_kidney: 1.4142
+hd_left_kidney: 1.4142
+hd_gallbladder: 2.0000
+hd_liver: 1.4142
+hd_stomach: 40.0625
+hd_aorta: 1.4142
+hd_pancreas: 21.4243
+DSC:0.8501588235575412
+hd:9.093642757325647
+********************
+img0035.nii.gz
+Dice_spleen: 0.9662
+Dice_right_kidney: 0.9386
+Dice_left_kidney: 0.9478
+Dice_gallbladder: 0.0000
+Dice_liver: 0.9719
+Dice_stomach: 0.8915
+Dice_aorta: 0.9326
+Dice_pancreas: 0.7535
+hd_spleen: 1.0000
+hd_right_kidney: 1.7321
+hd_left_kidney: 1.4142
+hd_gallbladder: 0.0000
+hd_liver: 1.4142
+hd_stomach: 2.0000
+hd_aorta: 1.0000
+hd_pancreas: 4.4721
+DSC:0.8002473732797404
+hd:1.629076735914331
+********************
+img0036.nii.gz
+Dice_spleen: 0.9617
+Dice_right_kidney: 0.9663
+Dice_left_kidney: 0.9629
+Dice_gallbladder: 0.6599
+Dice_liver: 0.9440
+Dice_stomach: 0.9388
+Dice_aorta: 0.8578
+Dice_pancreas: 0.7859
+hd_spleen: 1.4142
+hd_right_kidney: 1.0000
+hd_left_kidney: 1.4142
+hd_gallbladder: 10.1980
+hd_liver: 4.2426
+hd_stomach: 2.0000
+hd_aorta: 86.5188
+hd_pancreas: 4.1231
+DSC:0.8846681593702486
+hd:13.863874514737486
+********************
+img0038.nii.gz
+Dice_spleen: 0.9132
+Dice_right_kidney: 0.9414
+Dice_left_kidney: 0.9403
+Dice_gallbladder: 0.3935
+Dice_liver: 0.9659
+Dice_stomach: 0.7267
+Dice_aorta: 0.9302
+Dice_pancreas: 0.8384
+hd_spleen: 5.1962
+hd_right_kidney: 1.0000
+hd_left_kidney: 1.4142
+hd_gallbladder: 24.6475
+hd_liver: 1.4142
+hd_stomach: 10.4881
+hd_aorta: 1.4142
+hd_pancreas: 2.8284
+DSC:0.8311870308662271
+hd:6.050347505998278
+********************
+Mean_Dice
+Dice_spleen0.9478611303281895
+Dice_right_kidney0.8690214907431879
+Dice_left_kidney0.8743071348466969
+Dice_gallbladder0.6978898283976713
+Dice_liver0.9606530873206564
+Dice_stomach0.7609755505246132
+Dice_aorta0.9168284784386843
+Dice_pancreas0.7650912773665103
+Mean_hd
+hd_spleen2.133086429428758
+hd_right_kidney7.406657622907654
+hd_left_kidney15.274844748948768
+hd_gallbladder6.288660804774213
+hd_liver3.924916643664437
+hd_stomach17.140389162796577
+hd_aorta14.79223314177979
+hd_pancreas8.282931387420069
+********************
+dsc:0.8490784972457762
+hd:9.405464992715032
