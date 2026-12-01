@@ -65,6 +65,8 @@ The results obtained from training will be stored in the `output_xxx` folder und
 
 ## 5. Evaluation
 
+**2026-12-01:** The weight file has been made public: [Google Drive](https://drive.google.com/file/d/1fKNzfxYqM_IKt3BGKuwLIvVtYGabfLx9/view?usp=sharing). Reproduction and verification are welcome 🎉
+
 The `lsf3d/inferencedata` folder contains our evaluation results and the corresponding inference outcomes for the test set. If you wish to perform your own inference to obtain the test results, please modify the test path in `inference_xxx.py` within the `lsf3d` folder to point to your inference test set storage location. 
 To evaluate the code execution instructions, you can refer to the [inference.txt](https://github.com/Strivy-ZSY/litesegformer3d/blob/main/lsf3d/inferencedata/inference.txt) file.
 
