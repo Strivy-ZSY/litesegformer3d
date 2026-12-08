@@ -1,11 +1,6 @@
-# [Lightweight Medical Image Segmentation Incorporating Gaussian Mapping and Adaptive Feedforward](https://www.aas.net.cn/cn/article/doi/10.16383/j.aas.c260191?viewType=HTML)
+# Lightweight Medical Image Segmentation Incorporating Gaussian Mapping and Adaptive Feedforward
 
-<p align="center">
-  <a href="https://github.com/Strivy-ZSY/litesegformer3d"><img alt="stars" src="https://img.shields.io/github/stars/Strivy-ZSY/litesegformer3d?style=social"></a>
-  <a href="https://github.com/Strivy-ZSY/litesegformer3d/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/github/license/Strivy-ZSY/litesegformer3d?color=orange"></a>
-  <a href="https://github.com/Strivy-ZSY/litesegformer3d"><img alt="repo size" src="https://img.shields.io/github/repo-size/Strivy-ZSY/litesegformer3d"></a>
-  <a href="https://github.com/Strivy-ZSY/litesegformer3d/issues"><img alt="issues" src="https://img.shields.io/github/issues/Strivy-ZSY/litesegformer3d"></a>
-</p>
+[![AAS](https://github.com/Strivy-ZSY/litesegformer3d/blob/main/img/AAS-c260191-087f3f.svg)](https://www.aas.net.cn/cn/article/doi/10.16383/j.aas.c260191)
 
 如果您想阅读中文版本，点击[这里](README.md)
 
