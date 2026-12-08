@@ -12,7 +12,7 @@
 ## 1. Overview
 <img src="./img/LiteSegFormer3D.png" />
 
-Building on SegFormer3D, we have designed a lightweight and efficient medical image segmentation network, **LiteSegFormer3D**, which improves segmentation accuracy while reducing training time by one-third to one-half across three datasets. By introducing a novel feedforward processing method to accelerate training, employing a Gaussian kernel-based attention mechanism to reduce the parameter size and enhance spatial texture fitting, and combining asymmetric convolutions to compensate for shallow-layer features with pyramid-based supervision to accelerate convergence, we have achieved an efficient and accurate segmentation algorithm.
+We design LiteSegFormer3D, a lightweight and efficient medical image segmentation network based on SegFormer3D. The encoder adopts Lite KANformer blocks, in which adaptive Gaussian radial basis kernel lightweight attention (AGBLA) reduces parameters and enhances nonlinear fitting, and an adaptive normalized feedforward network (ANSFFN) calibrates feature distributions under small batch sizes. In the shallow skip connections, 3D asymmetric directional convolution (ADCNet3D) is introduced to compensate for edge details, and pyramid deep supervision is used to accelerate convergence. On BraTS 2017, ACDC, and Synapse, the model has only 1.73M trainable parameters, a 61.64% reduction from the baseline, while achieving higher segmentation accuracy than the baseline.
 
 ## 2. Installation
 
