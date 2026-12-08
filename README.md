@@ -1,7 +1,6 @@
-# [融合高斯映射与自适应前馈的轻量医学图像分割](https://www.aas.net.cn/cn/article/doi/10.16383/j.aas.c260191?viewType=HTML)
+# 融合高斯映射与自适应前馈的轻量医学图像分割
 
-
-[![AAS](https://img.shields.io/badge/AAS-c260191-087f3f.svg)](https://www.aas.net.cn/cn/article/doi/10.16383/j.aas.c260191)
+[![AAS](https://github.com/Strivy-ZSY/litesegformer3d/blob/main/img/AAS-c260191-087f3f.svg)](https://www.aas.net.cn/cn/article/doi/10.16383/j.aas.c260191)
 
 If you would like to view the English version, click [here](README_EN.md)
 
