@@ -12,7 +12,7 @@ If you would like to view the English version, click [here](README_EN.md)
 ## 1. 概述
 <img src="./img/LiteSegFormer3D.png" />
 
-我们基于SegFormer3D设计了轻量高效的医学图像分割网络LiteSegFormer3D。编码器采用Lite KANformer块，以自适应高斯径向基核轻量化注意力（AGBLA）降低参数并增强非线性拟合，配合自适应归一化前馈网络（ANSFFN）校准小批次特征分布；浅层跳跃连接引入3D非对称定向卷积（ADCNet3D）补偿边缘细节，并结合金字塔式深度监督加速收敛。在BraTS 2017、ACDC和Synapse三个数据集上，可训练参数仅1.73M、较基线缩减61.64%，分割精度均优于基线。
+我们基于SegFormer3D设计了轻量高效的医学图像分割网络**LiteSegFormer3D**。编码器采用Lite KANformer块，以自适应高斯径向基核轻量化注意力（AGBLA）降低参数并增强非线性拟合，配合自适应归一化前馈网络（ANSFFN）校准小批次特征分布；浅层跳跃连接引入3D非对称定向卷积（ADCNet3D）补偿边缘细节，并结合金字塔式深度监督加速收敛。在BraTS 2017、ACDC和Synapse三个数据集上，可训练参数仅1.73M、较基线缩减61.64%，分割精度均优于基线。
 
 ## 2. 安装
 ```cmd
